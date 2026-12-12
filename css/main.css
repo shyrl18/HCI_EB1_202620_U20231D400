@@ -1,1 +1,601 @@
 
+:root {
+  --color-lino: #ede4d3;      /* 60% dominante */
+  --color-arena: #c9b79c;     /* 30% secundario */
+  --color-avellana: #9c7a54;  /* 10% acento y tipografía */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* 60% Lino */
+body {
+  background-color: var(--color-lino);
+  color: black;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  background-color: var(--color-lino);
+  border-bottom: 2px solid var(--color-arena);
+  padding: 1rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+header > a {
+  color: black;
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+nav a {
+  color: var(--color-avellana);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+section {
+  border-radius: 12px;
+  padding: 2rem;
+  border: 2px solid var(--color-arena);
+}
+
+/* 60% Lino en propuesta y contacto */
+#propuesta,
+#contacto {
+  background-color: var(--color-lino);
+}
+
+/* 30% Arena en los 3 segmentos */
+#segmento-1,
+#segmento-2,
+#segmento-3 {
+  background-color: var(--color-arena);
+}
+
+h1,
+h2 {
+  color: black;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+h2 {
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+}
+
+p {
+  color: var(--color-avellana);
+  max-width: 65ch;
+  margin-bottom: 1rem;
+}
+
+/* 10% Avellana en botones y acciones */
+a[href="#contacto"],
+button[type="submit"] {
+  display: inline-block;
+  background-color: var(--color-avellana);
+  color: var(--color-lino);
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.35rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+a[href="#contacto"]:hover,
+button[type="submit"]:hover {
+  background-color: var(--color-arena);
+  color: var(--color-avellana);
+  outline: 2px solid var(--color-avellana);
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+input[type="email"] {
+  background-color: var(--color-lino);
+  color: var(--color-avellana);
+  border: 2px solid var(--color-avellana);
+  border-radius: 8px;
+  padding: 0.65rem 0.9rem;
+  min-width: 240px;
+}
+
+/* 30% Arena en el cierre */
+footer {
+  background-color: var(--color-arena);
+  border-top: 2px solid var(--color-avellana);
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+footer p {
+  margin-bottom: 0;
+}
+
+footer nav {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Disposición en dos columnas adaptables */
+.contenedor-doble-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+/* Tarjetas principales en Lino (#EDE4D3 - 60%) sobre sección Arena (#C9B79C - 30%) */
+.panel-filtros,
+.panel-asistente-ia {
+  background-color: var(--color-lino);
+  border: 2px solid var(--color-avellana);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.15rem;
+}
+
+.cabecera-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-bottom: 2px solid var(--color-arena);
+  padding-bottom: 0.75rem;
+}
+
+.cabecera-panel h3 {
+  color: var(--color-avellana);
+  font-size: 1.15rem;
+}
+
+/* Chips de habilidades activas en Arena (#C9B79C - 30%) */
+.lista-etiquetas-filtro {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.etiqueta-filtro {
+  background-color: var(--color-arena);
+  color: var(--color-avellana);
+  border: 2px solid var(--color-avellana);
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.boton-quitar-filtro {
+  background-color: var(--color-avellana);
+  color: var(--color-lino);
+  border: none;
+  border-radius: 50%;
+  width: 1.3rem;
+  height: 1.3rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.boton-quitar-filtro:hover,
+.boton-quitar-filtro:focus-visible {
+  background-color: var(--color-lino);
+  color: var(--color-avellana);
+  outline: 2px solid var(--color-avellana);
+}
+
+/* Sugerencias de habilidades */
+.subtitulo-bloque {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.grupo-botones-sugerencia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.boton-sugerencia-filtro {
+  background-color: var(--color-lino);
+  color: var(--color-avellana);
+  border: 2px dashed var(--color-avellana);
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.boton-sugerencia-filtro:hover,
+.boton-sugerencia-filtro:focus-visible {
+  background-color: var(--color-arena);
+  border-style: solid;
+}
+
+/* Elementos del Asistente de IA */
+.etiqueta-referencial {
+  display: inline-block;
+  background-color: var(--color-arena);
+  color: var(--color-avellana);
+  border: 1px solid var(--color-avellana);
+  border-radius: 999px;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.puntaje-compatibilidad {
+  background-color: var(--color-avellana);
+  color: var(--color-lino);
+  border-radius: 8px;
+  padding: 0.35rem 0.75rem;
+  font-weight: 700;
+}
+
+.tarjeta-resumen-bloque {
+  background-color: var(--color-arena);
+  border: 2px solid var(--color-avellana);
+  border-radius: 10px;
+  padding: 0.95rem 1.1rem;
+}
+
+.tarjeta-resumen-bloque h4 {
+  color: var(--color-avellana);
+  font-size: 0.98rem;
+  margin-bottom: 0.35rem;
+}
+
+.tarjeta-resumen-bloque p {
+  margin-bottom: 0;
+}
+
+/* Pie de paneles y botones (10% Avellana y 30% Arena) */
+.pie-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-top: 2px solid var(--color-arena);
+  padding-top: 0.95rem;
+}
+
+.dato-pie {
+  font-weight: 600;
+}
+
+.boton-principal {
+  background-color: var(--color-avellana);
+  color: var(--color-lino);
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.boton-principal:hover,
+.boton-principal:focus-visible {
+  background-color: var(--color-arena);
+  color: var(--color-avellana);
+  outline: 2px solid var(--color-avellana);
+}
+
+.boton-secundario {
+  background-color: var(--color-arena);
+  color: var(--color-avellana);
+  border: 2px solid var(--color-avellana);
+  border-radius: 8px;
+  padding: 0.55rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.boton-secundario:hover,
+.boton-secundario:focus-visible {
+  background-color: var(--color-avellana);
+  color: var(--color-lino);
+}
+/* Panel izquierdo: Comparador de trabajos (60% Lino) */
+.panel-comparacion-trabajos {
+  background-color: var(--color-lino);
+  border: 2px solid var(--color-avellana);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.15rem;
+}
+
+.lista-ofertas-comparadas {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+/* Tarjeta individual de cada oferta en Arena (#C9B79C - 30%) */
+.tarjeta-oferta {
+  background-color: var(--color-arena);
+  border: 2px solid var(--color-avellana);
+  border-radius: 10px;
+  padding: 0.95rem 1.1rem;
+}
+
+.cabecera-oferta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.cabecera-oferta h4 {
+  color: var(--color-avellana);
+  font-size: 1.02rem;
+}
+
+/* Badges de estado de postulación */
+.estado-postulacion {
+  background-color: var(--color-lino);
+  color: var(--color-avellana);
+  border: 1.5px solid var(--color-avellana);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+/* Estado destacado en Avellana (#9C7A54 - 10%) */
+.estado-activo {
+  background-color: var(--color-avellana);
+  color: var(--color-lino);
+}
+
+.detalles-oferta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.5rem;
+}
+
+.item-detalle {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-detalle dt {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.item-detalle dd {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+/* Controles del panel derecho (IA) */
+.grupo-control-estado {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.grupo-casillas-ia,
+.panel-privacidad-datos {
+  border: 2px solid var(--color-arena);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+}
+
+.grupo-casillas-ia legend,
+.panel-privacidad-datos legend {
+  color: var(--color-avellana);
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 0 0.4rem;
+}
+
+.rejilla-casillas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.55rem;
+  margin-top: 0.4rem;
+}
+
+.lista-privacidad {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+
+.casilla-opcion {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  font-size: 0.92rem;
+  cursor: pointer;
+  margin-bottom: 0;
+}
+
+.casilla-opcion input[type="checkbox"] {
+  accent-color: var(--color-avellana);
+  width: 1.05rem;
+  height: 1.05rem;
+  cursor: pointer;
+}
+/* Panel izquierdo: Traductor comparativo y perfil actualizable (60% Lino) */
+.panel-traductor-rubro {
+  background-color: var(--color-lino);
+  border: 2px solid var(--color-avellana);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.15rem;
+}
+
+.barra-rubros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.75rem;
+}
+
+.campo-rubro {
+  display: flex;
+  flex-direction: column;
+}
+
+.selector-rubro,
+.campo-texto-perfil {
+  background-color: var(--color-lino);
+  color: var(--color-avellana);
+  border: 2px solid var(--color-avellana);
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem;
+  font-family: inherit;
+  font-weight: 500;
+}
+
+/* Filas comparativas de traducción (30% Arena) */
+.lista-traduccion-habilidades {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.fila-traduccion {
+  background-color: var(--color-arena);
+  border: 2px solid var(--color-avellana);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem;
+}
+
+.celda-habilidad,
+.celda-traduccion {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.etiqueta-columna {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Bloque de perfil actualizable */
+.formulario-perfil-actualizable {
+  border-top: 2px solid var(--color-arena);
+  padding-top: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.fila-actualizar-perfil {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.campo-texto-perfil {
+  flex: 1 1 200px;
+}
+#contacto form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+#contacto input {
+  padding: 0.5rem;
+  border: 2px solid #9c7a54;
+  background: #ede4d3;
+  color: #9c7a54;
+}
+
+#contacto button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #9c7a54;
+  color: #ede4d3;
+  cursor: pointer;
+}
+
+#contacto p {
+  margin-top: 0.5rem;
+  color: #9c7a54;
+  font-weight: 600;
+}
