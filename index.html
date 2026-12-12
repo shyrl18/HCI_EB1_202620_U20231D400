@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conecta</title>
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+    
+  <header>
+    <a href="#inicio">Marca</a>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="#propuesta">Propuesta</a></li>
+        <li><a href="#segmento-1">Egresados y estudiantes</a></li>
+        <li><a href="#segmento-2">Profesionales con experiencia </a></li>
+        <li><a href="#segmento-3">Profesionales cambiantes</a></li>
+        <li><a href="#contacto">Ayuda</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <script src="js/main.js"></script>
+
+    <!-- Sección 1: Propuesta principal -->
+    <section id="propuesta" aria-labelledby="titulo-propuesta">
+      <h1 id="titulo-propuesta">Título principal de la propuesta</h1>
+      <p>Descripción breve del valor principal y llamada a la acción.</p>
+      <a href="#contacto">Comenzar ahora</a>
+    </section>
+
+    <!-- Sección 2: Segmento 1 -->
+    <section id="segmento-1" aria-labelledby="titulo-segmento-1">
+      <h2 id="titulo-segmento-1">Segmento 1</h2>
+      <p>Necesidad principal, solución ofrecida y acción clave para este perfil.</p>
+      <section id="segmento-filtros-ia" class="seccion-filtros-ia" aria-labelledby="titulo-filtros-ia">
+  <h2 id="titulo-filtros-ia">Explorador de habilidades y asistente de IA</h2>
+  <p>Filtra las habilidades requeridas para el puesto y revisa el resumen referencial generado por la asistente.</p>
+
+  <div class="contenedor-doble-panel">
+    <!-- Bloque 1: Cuadro de filtros de habilidades -->
+    <div class="panel-filtros" role="region" aria-label="Cuadro de filtros de habilidades">
+      <div class="cabecera-panel">
+        <h3 id="titulo-lista-filtros">Filtros de habilidades (3)</h3>
+        <button type="button" class="boton-secundario">Limpiar</button>
+      </div>
+
+      <ul class="lista-etiquetas-filtro" aria-labelledby="titulo-lista-filtros">
+        <li class="etiqueta-filtro">
+          <span>HTML5 y CSS3</span>
+          <button type="button" class="boton-quitar-filtro" aria-label="Quitar HTML5 y CSS3">&times;</button>
+        </li>
+        <li class="etiqueta-filtro">
+          <span>JavaScript</span>
+          <button type="button" class="boton-quitar-filtro" aria-label="Quitar JavaScript">&times;</button>
+        </li>
+        <li class="etiqueta-filtro">
+          <span>Git y GitHub</span>
+          <button type="button" class="boton-quitar-filtro" aria-label="Quitar Git y GitHub">&times;</button>
+        </li>
+      </ul>
+
+      <div class="bloque-agregar-habilidad">
+        <p class="subtitulo-bloque">Agregar habilidad:</p>
+        <div class="grupo-botones-sugerencia">
+          <button type="button" class="boton-sugerencia-filtro">+ Diseño Responsivo</button>
+          <button type="button" class="boton-sugerencia-filtro">+ Accesibilidad Web</button>
+          <button type="button" class="boton-sugerencia-filtro">+ SQL Básico</button>
+        </div>
+      </div>
+
+      <div class="pie-panel">
+        <span class="dato-pie">14 puestos compatibles</span>
+        <button type="button" class="boton-principal">Aplicar filtros</button>
+      </div>
+    </div>
+
+    <!-- Bloque 2: Asistente de IA referencial -->
+    <div class="panel-asistente-ia" role="region" aria-label="Resumen referencial del asistente de IA">
+      <div class="cabecera-panel">
+        <div>
+          <span class="etiqueta-referencial">Referencial</span>
+          <h3 id="titulo-resumen-ia">Asistente de IA · Resumen habilidades y puesto</h3>
+        </div>
+        <span class="puntaje-compatibilidad">82% afín</span>
+      </div>
+
+      <div class="tarjeta-resumen-bloque">
+        <h4>Habilidades detectadas</h4>
+        <p>Dominio sólido en maquetación semántica, lógica frontend y control de versiones colaborativo.</p>
+      </div>
+
+      <div class="tarjeta-resumen-bloque">
+        <h4>Encaje con el puesto</h4>
+        <p><strong>Desarrollador Frontend Junior:</strong> Cumples con el núcleo técnico solicitado; reforzar accesibilidad web aumentará tu compatibilidad.</p>
+      </div>
+
+      <div class="pie-panel">
+        <button type="button" class="boton-principal">Generar ruta de mejora</button>
+        <button type="button" class="boton-secundario">Cambiar puesto</button>
+      </div>
+    </div>
+  </div>
+</section>
+    </section>
+
+    <!-- Sección 3: Segmento 2 -->
+    <section id="segmento-2" aria-labelledby="titulo-segmento-2">
+      <h2 id="titulo-segmento-2">Segmento 2</h2>
+      <p>Necesidad principal, solución ofrecida y acción clave para este perfil.</p>
+      <section id="segmento-comparador-ia" class="seccion-comparador-ia" aria-labelledby="titulo-comparador-ia">
+  <h2 id="titulo-comparador-ia">Comparador de ofertas y control del asistente de IA</h2>
+  <p>Evalúa tus postulaciones según remuneración, jornada y estado actual, y configura qué información procesa la asistente.</p>
+
+  <div class="contenedor-doble-panel">
+    <!-- Cuadro 1: Comparación de trabajos (precio, tiempo y estado de postulación) -->
+    <div class="panel-comparacion-trabajos" role="region" aria-label="Tabla comparativa de trabajos y postulaciones">
+      <div class="cabecera-panel">
+        <h3 id="titulo-tabla-trabajos">Comparativa de ofertas (3)</h3>
+        <span class="dato-pie">Ordenado por compatibilidad</span>
+      </div>
+
+      <div class="lista-ofertas-comparadas">
+        <!-- Oferta 1 -->
+        <article class="tarjeta-oferta">
+          <div class="cabecera-oferta">
+            <h4>Practicante Frontend Web</h4>
+            <span class="estado-postulacion estado-activo">En entrevista</span>
+          </div>
+          <dl class="detalles-oferta">
+            <div class="item-detalle">
+              <dt>Pago / Precio:</dt>
+              <dd>S/ 1,400 / mes</dd>
+            </div>
+            <div class="item-detalle">
+              <dt>Tiempo:</dt>
+              <dd>30 h/semana · Híbrido</dd>
+            </div>
+          </dl>
+        </article>
+
+        <!-- Oferta 2 -->
+        <article class="tarjeta-oferta">
+          <div class="cabecera-oferta">
+            <h4>Asistente de Diseño UI</h4>
+            <span class="estado-postulacion">Postulación enviada</span>
+          </div>
+          <dl class="detalles-oferta">
+            <div class="item-detalle">
+              <dt>Pago / Precio:</dt>
+              <dd>S/ 1,250 / mes</dd>
+            </div>
+            <div class="item-detalle">
+              <dt>Tiempo:</dt>
+              <dd>24 h/semana · Remoto</dd>
+            </div>
+          </dl>
+        </article>
+
+        <!-- Oferta 3 -->
+        <article class="tarjeta-oferta">
+          <div class="cabecera-oferta">
+            <h4>Desarrollador Junior Web</h4>
+            <span class="estado-postulacion">En revisión</span>
+          </div>
+          <dl class="detalles-oferta">
+            <div class="item-detalle">
+              <dt>Pago / Precio:</dt>
+              <dd>S/ 1,800 / mes</dd>
+            </div>
+            <div class="item-detalle">
+              <dt>Tiempo:</dt>
+              <dd>40 h/semana · Presencial</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+
+      <div class="pie-panel">
+        <span class="dato-pie">3 postulaciones activas</span>
+        <button type="button" class="boton-principal">Ver detalle completo</button>
+      </div>
+    </div>
+
+    <!-- Cuadro 2: Asistente de IA con casillas de selección, pausa/actualización y privacidad -->
+    <div class="panel-asistente-ia" role="region" aria-label="Control de comparación y privacidad del asistente de IA">
+      <div class="cabecera-panel">
+        <div>
+          <span class="etiqueta-referencial">Referencial</span>
+          <h3 id="titulo-control-ia">Asistente de IA · Control de análisis</h3>
+        </div>
+        <div class="grupo-control-estado">
+          <button type="button" class="boton-secundario">Pausar resúmenes</button>
+          <button type="button" class="boton-principal">Actualizar</button>
+        </div>
+      </div>
+
+      <!-- Casillas para elegir qué ofertas y criterios comparar -->
+      <fieldset class="grupo-casillas-ia">
+        <legend>Ofertas y criterios a comparar:</legend>
+        <div class="rejilla-casillas">
+          <label class="casilla-opcion">
+            <input type="checkbox" name="ofertas" value="frontend" checked />
+            <span>Practicante Frontend</span>
+          </label>
+          <label class="casilla-opcion">
+            <input type="checkbox" name="ofertas" value="ui" checked />
+            <span>Asistente UI</span>
+          </label>
+          <label class="casilla-opcion">
+            <input type="checkbox" name="criterios" value="precio" checked />
+            <span>Criterio: Precio / Pago</span>
+          </label>
+          <label class="casilla-opcion">
+            <input type="checkbox" name="criterios" value="tiempo" checked />
+            <span>Criterio: Tiempo / Horario</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <!-- Resumen referencial generado según lo marcado -->
+      <div class="tarjeta-resumen-bloque">
+        <h4>Síntesis comparativa</h4>
+        <p><strong>Asistente de Diseño UI</strong> ofrece mejor equilibrio entre pago por hora y modalidad remota; <strong>Practicante Frontend</strong> lidera en avance de proceso.</p>
+      </div>
+
+      <!-- Panel para controlar qué datos comparte -->
+      <fieldset class="panel-privacidad-datos">
+        <legend>Control de datos compartidos con la IA:</legend>
+        <div class="lista-privacidad">
+          <label class="casilla-opcion">
+            <input type="checkbox" name="datos" value="habilidades" checked />
+            <span>Habilidades técnicas y disponibilidad horaria</span>
+          </label>
+          <label class="casilla-opcion">
+            <input type="checkbox" name="datos" value="pretension" checked />
+            <span>Pretensión salarial referencial</span>
+          </label>
+          <label class="casilla-opcion">
+            <input type="checkbox" name="datos" value="contacto" />
+            <span>Datos personales de contacto y CV completo</span>
+          </label>
+        </div>
+      </fieldset>
+    </div>
+  </div>
+</section>
+    </section>
+
+    <!-- Sección 4: Segmento 3 -->
+    <section id="segmento-3" aria-labelledby="titulo-segmento-3">
+      <h2 id="titulo-segmento-3">Segmento 3</h2>
+      <p>Necesidad principal, solución ofrecida y acción clave para este perfil.</p>
+      <section id="segmento-cambio-rubro" class="seccion-cambio-rubro" aria-labelledby="titulo-cambio-rubro">
+  <h2 id="titulo-cambio-rubro">Traductor de habilidades y asistente para cambio de rubro</h2>
+  <p>Traduce tus habilidades actuales hacia un nuevo rubro con perfil actualizable y evalúa de forma referencial el salto entre sectores.</p>
+
+  <div class="contenedor-doble-panel">
+    <!-- Cuadro 1: Traductor comparativo de habilidades a cambio de rubro + perfil actualizable -->
+    <div class="panel-traductor-rubro" role="region" aria-label="Traductor comparativo de habilidades y perfil actualizable">
+      <div class="cabecera-panel">
+        <h3 id="titulo-traductor-rubro">Traductor de habilidades y perfil</h3>
+        <button type="button" class="boton-secundario">Actualizar perfil</button>
+      </div>
+
+      <!-- Selector de cambio de rubro -->
+      <div class="barra-rubros">
+        <div class="campo-rubro">
+          <label for="rubro-actual">Rubro actual</label>
+          <select id="rubro-actual" class="selector-rubro">
+            <option value="soporte-operaciones" selected>Soporte y Operaciones</option>
+            <option value="atencion-comercial">Atención y Ventas</option>
+            <option value="administracion">Administración</option>
+          </select>
+        </div>
+
+        <div class="campo-rubro">
+          <label for="rubro-destino">Nuevo rubro objetivo</label>
+          <select id="rubro-destino" class="selector-rubro">
+            <option value="desarrollo-web" selected>Desarrollo Web y Producto Digital</option>
+            <option value="analisis-datos">Análisis de Datos</option>
+            <option value="ux-investigacion">UX e Investigación de Usuarios</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Comparativa directa: habilidad actual -> equivalencia en nuevo rubro -->
+      <div class="lista-traduccion-habilidades">
+        <div class="fila-traduccion">
+          <div class="celda-habilidad">
+            <span class="etiqueta-columna">Habilidad actual</span>
+            <strong>Resolución de incidencias y documentación de procesos</strong>
+          </div>
+          <div class="celda-traduccion">
+            <span class="etiqueta-columna">Equivalencia en nuevo rubro</span>
+            <strong>Depuración de errores, reporte claro y documentación técnica</strong>
+          </div>
+        </div>
+
+        <div class="fila-traduccion">
+          <div class="celda-habilidad">
+            <span class="etiqueta-columna">Habilidad actual</span>
+            <strong>Coordinación con áreas y seguimiento de entregables</strong>
+          </div>
+          <div class="celda-traduccion">
+            <span class="etiqueta-columna">Equivalencia en nuevo rubro</span>
+            <strong>Trabajo colaborativo en ciclos ágiles y control de versiones</strong>
+          </div>
+        </div>
+
+        <div class="fila-traduccion">
+          <div class="celda-habilidad">
+            <span class="etiqueta-columna">Habilidad actual</span>
+            <strong>Organización de registros y métricas operativas</strong>
+          </div>
+          <div class="celda-traduccion">
+            <span class="etiqueta-columna">Equivalencia en nuevo rubro</span>
+            <strong>Estructuración de datos, consultas y medición de resultados</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Perfil actualizable rápido -->
+      <form class="formulario-perfil-actualizable" action="#" method="post">
+        <label for="nueva-habilidad-perfil">Añadir o actualizar habilidad en tu perfil</label>
+        <div class="fila-actualizar-perfil">
+          <input
+            id="nueva-habilidad-perfil"
+            class="campo-texto-perfil"
+            type="text"
+            placeholder="Ej. Manejo de hojas de cálculo o atención al cliente"
+          />
+          <button type="submit" class="boton-principal">Guardar en perfil</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Cuadro 2: Asistente referencial para analizar el cambio de un rubro a otro -->
+    <div class="panel-asistente-ia" role="region" aria-label="Asistente de IA para análisis de cambio de rubro">
+      <div class="cabecera-panel">
+        <div>
+          <span class="etiqueta-referencial">Referencial</span>
+          <h3 id="titulo-asistente-rubro">Asistente de IA · Análisis de cambio de rubro</h3>
+        </div>
+        <span class="puntaje-compatibilidad">Transición media</span>
+      </div>
+
+      <div class="tarjeta-resumen-bloque">
+        <h4>Trayectoria analizada</h4>
+        <p><strong>Soporte y Operaciones</strong> hacia <strong>Desarrollo Web y Producto Digital</strong>.</p>
+      </div>
+
+      <div class="tarjeta-resumen-bloque">
+        <h4>Fortalezas transferibles</h4>
+        <p>Tu base en diagnóstico de problemas, orden documental y coordinación de tareas se adapta bien a entornos de software.</p>
+      </div>
+
+      <div class="tarjeta-resumen-bloque">
+        <h4>Brechas y pasos sugeridos</h4>
+        <p>Conviene sumar práctica en maquetación, lógica de programación y un proyecto visible que muestre cómo aplicas tus habilidades previas.</p>
+      </div>
+
+      <div class="pie-panel">
+        <span class="dato-pie">Estimación orientativa</span>
+        <button type="button" class="boton-principal">Ver plan de transición</button>
+      </div>
+    </div>
+  </div>
+</section>
+    </section>
+
+    <!-- Sección 5: Contacto / Cierre -->
+   <section id="contacto">
+  <h2>Contacto</h2>
+  <form>
+    <label for="correo">Correo</label>
+    <input id="correo" type="email" required />
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Marca. Todos los derechos reservados.</p>
+    <nav aria-label="Enlaces legales">
+      <a href="#privacidad">Privacidad</a>
+      <a href="#terminos">Términos</a>
+    </nav>
+  </footer>
+</body>
+</html>
